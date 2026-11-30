@@ -1,0 +1,11 @@
+.DS_Store
+
+# Whitelist: only the listed skills (and top-level files) are tracked.
+/*
+!/spec-driven-dev/
+!/targeted-sdd/
+!/diagnose-crash/
+!/progress-table/
+!/README.md
+!/LICENSE
+!/.gitignore
