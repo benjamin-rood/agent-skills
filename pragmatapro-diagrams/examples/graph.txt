@@ -1,0 +1,12 @@
+􀓭       merge feature
+│􀊑
+│ 􀓡     add the check
+│ │􀊑
+│ │ 􀓡   try rounded corners
+│ ├─╯
+│ 􀓡     start the script
+├─╯
+│
+􀓡       fix a typo
+│
+􀓮       first commit

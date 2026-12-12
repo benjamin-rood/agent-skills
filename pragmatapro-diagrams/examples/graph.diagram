@@ -1,0 +1,19 @@
+# A commit graph, newest first. Curves go where the upper line runs on; a branch's start uses a right angle.
+[
+    ["path", [(0, 0), (11, 0)]],
+
+    ["bend", 1, 0, 2],                     # the merge at the top: main runs on, the feature line leaves it
+    ["path", [(2, 2), (7, 2), (7, 0)]],    # the feature branch, back down to where it started
+
+    ["bend", 3, 2, 4],                     # a second branch, merged into the feature branch
+    ["path", [(4, 4), (5, 4), (5, 2)]],
+
+    ["dot", (0, 0), (2, 2), (4, 4), (6, 2), (9, 0), (11, 0)],
+
+    ["text", 0, 8, "merge feature"],
+    ["text", 2, 8, "add the check"],
+    ["text", 4, 8, "try rounded corners"],
+    ["text", 6, 8, "start the script"],
+    ["text", 9, 8, "fix a typo"],
+    ["text", 11, 8, "first commit"],
+]

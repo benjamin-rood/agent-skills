@@ -1,0 +1,14 @@
+# Entity-relationship: crow's feet for "many", heavy and double borders, a struck-through (removed) relation.
+[
+    ["box", 0, 0, 4, 14, ["customer", "id  name"]],
+    ["box", 0, 22, 6, 14, ["order", "id  total", "", "placed_at"], {"look": "heavy"}],
+    ["box", 0, 44, 4, 14, ["line item", "qty  price"]],
+    ["box", 7, 22, 3, 14, ["audit log"], {"look": "double"}],
+
+    # one customer, many orders: the foot is the character next to the "many" box
+    ["path", [(1, 13), (1, 22)]], ["mark", 1, 21, "\U001003E1"],
+    # one order, many line items
+    ["path", [(2, 35), (2, 44)]], ["mark", 2, 43, "\U001003E1"],
+    # a removed relation: struck through
+    ["path", [(5, 28), (7, 28)]], ["mark", 6, 28, "\U00100348"],
+]

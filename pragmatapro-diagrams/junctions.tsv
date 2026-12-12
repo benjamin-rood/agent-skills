@@ -1,0 +1,510 @@
+e w	2500 100349
+n s	2502 100348
+e s	250C 256D
+s w	2510 256E
+n e	2514 2570
+n w	2518 256F
+n e s	251C
+n s w	2524
+e s w	252C
+n e w	2534
+n e s w	253C 100344 100345
+ne sw	2571
+se nw	2572
+ne se sw nw	2573 100346 100347
+w	2574
+n	2575
+e	2576
+s	2577
+e se	10037A
+s sw w	1003B1
+ne	100364
+n nw	100367
+nw	100363
+sw	100365
+se	100366
+n ne	100368
+se s	100369
+s sw	10036A
+ne nw	10036B
+se sw	10036C
+sw nw	10036D
+ne se	10036E
+e nw	10036F
+ne w	100370
+se w	100371
+e sw	100372
+s nw	100373
+ne s	100374
+n sw	100375
+n se	100376
+w nw	100377
+ne e	100378
+sw w	100379
+ne se nw	100380
+ne sw nw	100381
+ne se sw	100382
+se sw nw	100383
+ne s nw	100384
+n se sw	100385
+n e sw	100386
+n se w	100387
+e s nw	100388
+ne s w	100389
+ne sw w	10038A
+e se nw	10038B
+se w nw	10038C
+ne e sw	10038D
+n se nw	10038E
+n ne sw	10038F
+ne s sw	100390
+se s nw	100391
+n s sw	100392
+n se s	100393
+n s nw	100394
+n ne s	100395
+e sw w	100396
+e se w	100397
+e w nw	100398
+ne e w	100399
+se sw w	10039A
+e se sw	10039B
+ne w nw	10039C
+ne e nw	10039D
+s sw nw	10039E
+ne se s	10039F
+n sw nw	1003A0
+n ne se	1003A1
+n e se	1003A2
+n sw w	1003A3
+ne e s	1003A4
+s w nw	1003A5
+e s sw	1003A6
+se s w	1003A7
+n e nw	1003A8
+n ne w	1003A9
+n ne nw	1003AA
+se s sw	1003AB
+sw w nw	1003AC
+ne e se	1003AD
+n ne e	1003AE
+n w nw	1003AF
+e se s	1003B0
+e sw nw	1003B2
+ne se w	1003B3
+n ne se sw	1003C0
+ne se sw w	1003C1
+ne s sw nw	1003C2
+ne e sw nw	1003C3
+e se sw nw	1003C4
+n se sw nw	1003C5
+ne se s nw	1003C6
+ne se w nw	1003C9
+n e sw w	1003CA
+ne e s w	1003CB
+e s w nw	1003CC
+n e se w	1003CD
+n e s sw	1003CE
+n se s w	1003CF
+n e s nw	1003D0
+n ne s w	1003D1
+n se sw w	1003D2
+n e se sw	1003D3
+ne s w nw	1003D4
+ne e s nw	1003D5
+n e sw nw	1003D6
+n ne se w	1003D7
+e s sw nw	1003D8
+ne se s w	1003D9
+n ne s sw	1003DA
+n se s nw	1003DB
+ne e sw w	1003DC
+e se w nw	1003DD
+n se s sw	1003DE
+n ne s nw	1003DF
+e sw w nw	1003E0
+ne e se w	1003E1
+n ne e sw	1003E2
+n se w nw	1003E3
+e se s nw	1003E4
+ne s sw w	1003E5
+ne se s sw	1003E6
+se s sw nw	1003E7
+n ne se nw	1003E8
+n ne sw nw	1003E9
+ne e se sw	1003EA
+se sw w nw	1003EB
+ne e se nw	1003EC
+ne sw w nw	1003ED
+n s sw nw	1003EE
+n ne se s	1003EF
+e se sw w	1003F0
+ne e w nw	1003F1
+ne e s sw	1003F2
+se s w nw	1003F3
+n e se nw	1003F4
+n ne sw w	1003F5
+e s sw w	1003F6
+e se s w	1003F7
+n e w nw	1003F8
+n ne e w	1003F9
+n s sw w	1003FA
+n e se s	1003FB
+n s w nw	1003FC
+n ne e s	1003FD
+se s sw w	1003FE
+e se s sw	1003FF
+n ne w nw	100400
+n ne e nw	100401
+n sw w nw	100402
+n ne e se	100403
+s sw w nw	100404
+ne e se s	100405
+n ne se sw nw	100420
+ne se s sw nw	100421
+ne e se sw nw	100422
+ne se sw w nw	100423
+n ne se sw w	100424
+n e se sw nw	100425
+ne se s w nw	100426
+ne e s sw nw	100427
+n ne se s sw	100428 100433
+n se s sw nw	100429 100432
+n ne se s nw	10042A 100431
+n ne s sw nw	10042B 100430
+ne e se sw w	10042C
+e se sw w nw	10042D
+ne e se w nw	10042E
+ne e sw w nw	10042F
+n e se sw w	100434
+ne e s w nw	100435
+n e s sw nw	100436
+n ne se s w	100437
+n ne e s sw	100438
+n se s w nw	100439
+n e se s nw	10043A
+n ne s sw w	10043B
+n ne e sw w	10043C
+n e se w nw	10043D
+e se s w nw	10043E
+ne e s sw w	10043F
+n se s sw w	100444
+n e se s sw	100445
+n ne s w nw	100446
+n ne e s nw	100447
+n e sw w nw	100448
+n ne e se w	100449
+e s sw w nw	10044A
+ne e se s w	10044B
+n e s sw w	10044C
+n e se s w	10044D
+n e s w nw	10044E
+n ne e s w	10044F
+ne se s sw w	100450
+e se s sw nw	100451
+n ne se w nw	100452
+n ne e sw nw	100453
+n ne e se sw	100454
+n se sw w nw	100455
+ne e se s nw	100456
+ne s sw w nw	100457
+ne e se s sw	100458
+se s sw w nw	100459
+n ne e se nw	10045A
+n ne sw w nw	10045B
+e se s sw w	10045C
+n ne e w nw	10045D
+n s sw w nw	10045E
+n ne e se s	10045F
+n ne se s sw nw	100460
+ne e se sw w nw	100461
+n ne e s sw w	100462
+n e se s w nw	100463
+n ne e se sw w	100464
+n e se sw w nw	100465
+ne e se s w nw	100466
+ne e s sw w nw	100467
+n ne se s sw w	100468
+n e se s sw nw	100469
+n ne se s w nw	10046A
+n ne e s sw nw	10046B
+n ne se sw w nw	10046C
+n ne e se sw nw	10046D
+ne se s sw w nw	10046E
+ne e se s sw nw	10046F
+n e se s sw w	100470
+n ne e s w nw	100471
+n e s sw w nw	100472
+n ne e se s w	100473
+ne e se s sw w	100474
+e se s sw w nw	100475
+n ne e se w nw	100476
+n ne e sw w nw	100477
+n ne s sw w nw	10047C
+n ne e se s nw	10047D
+n se s sw w nw	10047E
+n ne e se s sw	10047F
+n ne e se s sw nw	100480
+n ne e se sw w nw	100481
+ne e se s sw w nw	100482
+n ne e se s sw w	100483
+n ne e s sw w nw	100484
+n e se s sw w nw	100485
+n ne e se s w nw	100486
+n ne se s sw w nw	100487
+n ne e se s sw w nw	100488
+dot n e s w	1004E0
+dot n s	1004E1
+dot e w	1004E2
+dot n e s	1004E3
+dot n s w	1004E4
+dot e s w	1004E5
+dot n e w	1004E6
+dot e s	1004E7
+dot s w	1004E8
+dot n e	1004E9
+dot n w	1004EA
+dot e	1004EB
+dot w	1004EC
+dot s	1004ED
+dot n	1004EE
+dot ne sw	100500
+dot se nw	100501
+dot ne se sw nw	100502
+dot nw	100503
+dot ne	100504
+dot sw	100505
+dot se	100506
+dot n nw	100507
+dot n ne	100508
+dot se s	100509
+dot s sw	10050A
+dot ne nw	10050B
+dot se sw	10050C
+dot sw nw	10050D
+dot ne se	10050E
+dot e nw	10050F
+dot ne w	100510
+dot se w	100511
+dot e sw	100512
+dot s nw	100513
+dot ne s	100514
+dot n sw	100515
+dot n se	100516
+dot w nw	100517
+dot ne e	100518
+dot sw w	100519
+dot e se	10051A
+dot ne se nw	100520
+dot ne sw nw	100521
+dot ne se sw	100522
+dot se sw nw	100523
+dot ne s nw	100524
+dot n se sw	100525
+dot n e sw	100526
+dot n se w	100527
+dot e s nw	100528
+dot ne s w	100529
+dot ne sw w	10052A
+dot e se nw	10052B
+dot se w nw	10052C
+dot ne e sw	10052D
+dot n se nw	10052E
+dot n ne sw	10052F
+dot ne s sw	100530
+dot se s nw	100531
+dot n s sw	100532
+dot n se s	100533
+dot n s nw	100534
+dot n ne s	100535
+dot e sw w	100536
+dot e se w	100537
+dot e w nw	100538
+dot ne e w	100539
+dot se sw w	10053A
+dot e se sw	10053B
+dot ne w nw	10053C
+dot ne e nw	10053D
+dot s sw nw	10053E
+dot ne se s	10053F
+dot n sw nw	100540
+dot n ne se	100541
+dot n e se	100542
+dot n sw w	100543
+dot ne e s	100544
+dot s w nw	100545
+dot e s sw	100546
+dot se s w	100547
+dot n e nw	100548
+dot n ne w	100549
+dot n ne nw	10054A
+dot se s sw	10054B
+dot sw w nw	10054C
+dot ne e se	10054D
+dot n ne e	10054E
+dot n w nw	10054F
+dot e se s	100550
+dot s sw w	100551
+dot e sw nw	100552
+dot ne se w	100553
+dot n ne se sw	100560
+dot ne se sw w	100561
+dot ne s sw nw	100562
+dot ne e sw nw	100563
+dot e se sw nw	100564
+dot n se sw nw	100565
+dot ne se s nw	100566
+dot ne se w nw	100569
+dot n e sw w	10056A
+dot ne e s w	10056B
+dot e s w nw	10056C
+dot n e se w	10056D
+dot n e s sw	10056E
+dot n se s w	10056F
+dot n e s nw	100570
+dot n ne s w	100571
+dot n se sw w	100572
+dot n e se sw	100573
+dot ne s w nw	100574
+dot ne e s nw	100575
+dot n e sw nw	100576
+dot n ne se w	100577
+dot e s sw nw	100578
+dot ne se s w	100579
+dot n ne s sw	10057A
+dot n se s nw	10057B
+dot ne e sw w	10057C
+dot e se w nw	10057D
+dot n se s sw	10057E
+dot n ne s nw	10057F
+dot e sw w nw	100580
+dot ne e se w	100581
+dot n ne e sw	100582
+dot n se w nw	100583
+dot e se s nw	100584
+dot ne s sw w	100585
+dot ne se s sw	100586
+dot se s sw nw	100587
+dot n ne se nw	100588
+dot n ne sw nw	100589
+dot ne e se sw	10058A
+dot se sw w nw	10058B
+dot ne e se nw	10058C
+dot ne sw w nw	10058D
+dot n s sw nw	10058E
+dot n ne se s	10058F
+dot e se sw w	100590
+dot ne e w nw	100591
+dot ne e s sw	100592
+dot se s w nw	100593
+dot n e se nw	100594
+dot n ne sw w	100595
+dot e s sw w	100596
+dot e se s w	100597
+dot n e w nw	100598
+dot n ne e w	100599
+dot n s sw w	10059A
+dot n e se s	10059B
+dot n s w nw	10059C
+dot n ne e s	10059D
+dot se s sw w	10059E
+dot e se s sw	10059F
+dot n ne w nw	1005A0
+dot n ne e nw	1005A1
+dot n sw w nw	1005A2
+dot n ne e se	1005A3
+dot s sw w nw	1005A4
+dot ne e se s	1005A5
+dot n ne se sw nw	1005C0
+dot ne se s sw nw	1005C1
+dot ne e se sw nw	1005C2
+dot ne se sw w nw	1005C3
+dot n ne se sw w	1005C4
+dot n e se sw nw	1005C5
+dot ne se s w nw	1005C6
+dot ne e s sw nw	1005C7
+dot n ne se s sw	1005C8 1005D3
+dot n se s sw nw	1005C9 1005D2
+dot n ne se s nw	1005CA 1005D1
+dot n ne s sw nw	1005CB 1005D0
+dot ne e se sw w	1005CC
+dot e se sw w nw	1005CD
+dot ne e se w nw	1005CE
+dot ne e sw w nw	1005CF
+dot n e se sw w	1005D4
+dot ne e s w nw	1005D5
+dot n e s sw nw	1005D6
+dot n ne se s w	1005D7
+dot n ne e s sw	1005D8
+dot n se s w nw	1005D9
+dot n e se s nw	1005DA
+dot n ne s sw w	1005DB
+dot n ne e sw w	1005DC
+dot n e se w nw	1005DD
+dot e se s w nw	1005DE
+dot ne e s sw w	1005DF
+dot n se s sw w	1005E4
+dot n e se s sw	1005E5
+dot n ne s w nw	1005E6
+dot n ne e s nw	1005E7
+dot n e sw w nw	1005E8
+dot n ne e se w	1005E9
+dot e s sw w nw	1005EA
+dot ne e se s w	1005EB
+dot n e s sw w	1005EC
+dot n e se s w	1005ED
+dot n e s w nw	1005EE
+dot n ne e s w	1005EF
+dot ne se s sw w	1005F0
+dot e se s sw nw	1005F1
+dot n ne se w nw	1005F2
+dot n ne e sw nw	1005F3
+dot n ne e se sw	1005F4
+dot n se sw w nw	1005F5
+dot ne e se s nw	1005F6
+dot ne s sw w nw	1005F7
+dot ne e se s sw	1005F8
+dot se s sw w nw	1005F9
+dot n ne e se nw	1005FA
+dot n ne sw w nw	1005FB
+dot e se s sw w	1005FC
+dot n ne e w nw	1005FD
+dot n s sw w nw	1005FE
+dot n ne e se s	1005FF
+dot n ne se s sw nw	100600
+dot ne e se sw w nw	100601
+dot n ne e s sw w	100602
+dot n e se s w nw	100603
+dot n ne e se sw w	100604
+dot n e se sw w nw	100605
+dot ne e se s w nw	100606
+dot ne e s sw w nw	100607
+dot n ne se s sw w	100608
+dot n e se s sw nw	100609
+dot n ne se s w nw	10060A
+dot n ne e s sw nw	10060B
+dot n ne se sw w nw	10060C
+dot n ne e se sw nw	10060D
+dot ne se s sw w nw	10060E
+dot ne e se s sw nw	10060F
+dot n e se s sw w	100610
+dot n ne e s w nw	100611
+dot n e s sw w nw	100612
+dot n ne e se s w	100613
+dot ne e se s sw w	100614
+dot e se s sw w nw	100615
+dot n ne e se w nw	100616
+dot n ne e sw w nw	100617
+dot n ne s sw w nw	10061C
+dot n ne e se s nw	10061D
+dot n se s sw w nw	10061E
+dot n ne e se s sw	10061F
+dot n ne e se s sw nw	100620
+dot n ne e se sw w nw	100621
+dot ne e se s sw w nw	100622
+dot n ne e se s sw w	100623
+dot n ne e s sw w nw	100624
+dot n e se s sw w nw	100625
+dot n ne e se s w nw	100626
+dot n ne se s sw w nw	100627
+dot n ne e se s sw w nw	100628
